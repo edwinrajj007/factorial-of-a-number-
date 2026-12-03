@@ -53,11 +53,14 @@ END
 
 ```
 OUTPUT
+<img width="972" height="589" alt="image" src="https://github.com/user-attachments/assets/13575300-2093-498b-8749-682f60c036f9" />
+
 
 (Keil output screenshot can be inserted here)
 
 ---
 MANUAL CALCULATIONS
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-03 at 9 44 12 AM" src="https://github.com/user-attachments/assets/00e28f34-ad69-4b45-bbf7-70cf8db576ef" />
 
 ---
 
